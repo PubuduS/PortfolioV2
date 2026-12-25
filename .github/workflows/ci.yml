@@ -313,7 +313,7 @@ jobs:
           echo "GOOGLE_APPLICATION_CREDENTIALS=$RUNNER_TEMP/firebase-service-account.json" >> "$GITHUB_ENV"
 
       - name: Write Functions deploy params
-        run: printf 'GA4_PROPERTY_ID=\n' > functions/.env.portfolio-c9b8e
+        run: printf 'GA4_PROPERTY_ID=478384968\n' > functions/.env.portfolio-c9b8e
 
       - name: Build the production site
         run: npm run build

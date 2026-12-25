@@ -34,9 +34,9 @@ import {
 
 const gmailAppPassword = defineSecret('GMAIL_APP_PASSWORD');
 
-/** Numeric GA4 property. Empty until the dashboard is connected. */
+/** Numeric GA4 property linked to the Firebase project. */
 const ga4PropertyId = defineString('GA4_PROPERTY_ID', {
-  default: '',
+  default: '478384968',
   description: 'Numeric GA4 property id for the admin analytics dashboard.',
 });
 

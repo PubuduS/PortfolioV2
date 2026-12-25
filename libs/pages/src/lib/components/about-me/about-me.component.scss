@@ -3,6 +3,8 @@
 .about-full {
   @include section-shell($nocturne-navy);
 
+  min-block-size: 100vh;
+
   .about-img {
     position: relative;
     margin: 0;
