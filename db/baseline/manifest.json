@@ -1,6 +1,6 @@
 {
   "sourceProjectId": "portfolio-c9b8e",
-  "capturedAt": "2026-11-07T09:54:49.449Z",
+  "capturedAt": "2026-12-25T02:24:27.312Z",
   "sanitizerVersion": 4,
   "firestore": {
     "about-me-section": {
@@ -25,7 +25,7 @@
     },
     "featured-project-section": {
       "docCount": 3,
-      "sha256": "561c82cffdf2fcfc8c274ad1821f93668aa6329ef9932c0fc76567da97cfa3a6"
+      "sha256": "2f3423a708977c438d59b407d3f47ac685225cffd3f43171639be28941159519"
     },
     "project-data-section": {
       "docCount": 7,
@@ -74,13 +74,13 @@
       "contentType": "application/pdf"
     },
     "portfolio/featured-projects/ID-01-Image.webp": {
-      "sha256": "9054e2b3b5003a2f68dacc951621217537f14c5a36187b1740dfacf93596d3cd",
-      "bytes": 44950,
+      "sha256": "84f1156cc502c38685eb2031580141e2a3a498b546e2e346f92e2b03109aa684",
+      "bytes": 35688,
       "contentType": "application/octet-stream"
     },
     "portfolio/featured-projects/ID-02-Image.webp": {
-      "sha256": "d6f63d64c5b5097c1cd176b3783ce473bdc3c893ef5e57b2c5bcbd2d8820d384",
-      "bytes": 49810,
+      "sha256": "4716ea9933a153128fada50c1601fe215f57339ea8adc57368ae772d2ede149d",
+      "bytes": 83846,
       "contentType": "application/octet-stream"
     },
     "portfolio/featured-projects/ID-03-Image.webp": {

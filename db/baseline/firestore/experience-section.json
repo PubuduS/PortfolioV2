@@ -4,9 +4,37 @@
     "data": {
       "type": "map",
       "fields": {
+        "shortDescription": {
+          "type": "string",
+          "value": "Engineered an inventory control software for Sapna, a small business in Sri Lanka, to streamline inventory management processes."
+        },
+        "startDate": {
+          "type": "string",
+          "value": "2013-12-31"
+        },
+        "endDate": {
+          "type": "string",
+          "value": "2015-02-28"
+        },
         "timePeriod": {
           "type": "string",
           "value": "2013 - 2015"
+        },
+        "position": {
+          "type": "string",
+          "value": "Software Engineer (JAVA) Java Institute"
+        },
+        "isCurrent": {
+          "type": "boolean",
+          "value": false
+        },
+        "employer": {
+          "type": "string",
+          "value": "Java Institute"
+        },
+        "id": {
+          "type": "integer",
+          "value": "1"
         },
         "points": {
           "type": "array",
@@ -20,34 +48,6 @@
               "value": "Enhanced my working knowledge of SQL and Java tools, as well as OOP concepts, through completion of project tasks."
             }
           ]
-        },
-        "startDate": {
-          "type": "string",
-          "value": "2013-12-31"
-        },
-        "position": {
-          "type": "string",
-          "value": "Software Engineer (JAVA) Java Institute"
-        },
-        "id": {
-          "type": "integer",
-          "value": "1"
-        },
-        "employer": {
-          "type": "string",
-          "value": "Java Institute"
-        },
-        "shortDescription": {
-          "type": "string",
-          "value": "Engineered an inventory control software for Sapna, a small business in Sri Lanka, to streamline inventory management processes."
-        },
-        "isCurrent": {
-          "type": "boolean",
-          "value": false
-        },
-        "endDate": {
-          "type": "string",
-          "value": "2015-02-28"
         }
       }
     }
@@ -57,29 +57,13 @@
     "data": {
       "type": "map",
       "fields": {
-        "id": {
-          "type": "integer",
-          "value": "2"
-        },
-        "employer": {
+        "timePeriod": {
           "type": "string",
-          "value": "Larson Commons"
-        },
-        "isCurrent": {
-          "type": "boolean",
-          "value": false
+          "value": "2018 - 2019"
         },
         "shortDescription": {
           "type": "string",
           "value": "Help with day to day operations of the student cafeteria"
-        },
-        "position": {
-          "type": "string",
-          "value": "Student Worker (Part-Time) at Larson Commons"
-        },
-        "endDate": {
-          "type": "string",
-          "value": "2019-03-01"
         },
         "points": {
           "type": "array",
@@ -106,9 +90,25 @@
           "type": "string",
           "value": "2018-01-01"
         },
-        "timePeriod": {
+        "id": {
+          "type": "integer",
+          "value": "2"
+        },
+        "endDate": {
           "type": "string",
-          "value": "2018 - 2019"
+          "value": "2019-03-01"
+        },
+        "employer": {
+          "type": "string",
+          "value": "Larson Commons"
+        },
+        "position": {
+          "type": "string",
+          "value": "Student Worker (Part-Time) at Larson Commons"
+        },
+        "isCurrent": {
+          "type": "boolean",
+          "value": false
         }
       }
     }
@@ -118,6 +118,18 @@
     "data": {
       "type": "map",
       "fields": {
+        "shortDescription": {
+          "type": "string",
+          "value": "This is my senior capstone project for final year in South Dakota State University."
+        },
+        "endDate": {
+          "type": "string",
+          "value": "2019-08-01"
+        },
+        "isCurrent": {
+          "type": "boolean",
+          "value": false
+        },
         "points": {
           "type": "array",
           "values": [
@@ -135,37 +147,25 @@
             }
           ]
         },
-        "shortDescription": {
+        "startDate": {
           "type": "string",
-          "value": "This is my senior capstone project for final year in South Dakota State University."
-        },
-        "id": {
-          "type": "integer",
-          "value": "3"
-        },
-        "endDate": {
-          "type": "string",
-          "value": "2019-08-01"
-        },
-        "position": {
-          "type": "string",
-          "value": "Part-Time Web Developer at Peace Lutheran Early Childhood Center."
-        },
-        "isCurrent": {
-          "type": "boolean",
-          "value": false
-        },
-        "timePeriod": {
-          "type": "string",
-          "value": "2018 - 2019"
+          "value": "2018-01-01"
         },
         "employer": {
           "type": "string",
           "value": "Peace Lutheran Early Childhood Center"
         },
-        "startDate": {
+        "timePeriod": {
           "type": "string",
-          "value": "2018-01-01"
+          "value": "2018 - 2019"
+        },
+        "position": {
+          "type": "string",
+          "value": "Part-Time Web Developer at Peace Lutheran Early Childhood Center."
+        },
+        "id": {
+          "type": "integer",
+          "value": "3"
         }
       }
     }
@@ -179,25 +179,17 @@
           "type": "integer",
           "value": "4"
         },
-        "endDate": {
+        "shortDescription": {
           "type": "string",
-          "value": "2021-02-01"
-        },
-        "timePeriod": {
-          "type": "string",
-          "value": "2019 - 2021"
+          "value": "Contributed to the development and optimization of Sencore MRD5800 and MRD7000 advanced modular decoder product lines, as well as associated sub-brands."
         },
         "startDate": {
           "type": "string",
           "value": "2019-09-01"
         },
-        "employer": {
+        "endDate": {
           "type": "string",
-          "value": "Sencore.Inc"
-        },
-        "isCurrent": {
-          "type": "boolean",
-          "value": false
+          "value": "2021-02-01"
         },
         "position": {
           "type": "string",
@@ -228,9 +220,17 @@
             }
           ]
         },
-        "shortDescription": {
+        "employer": {
           "type": "string",
-          "value": "Contributed to the development and optimization of Sencore MRD5800 and MRD7000 advanced modular decoder product lines, as well as associated sub-brands."
+          "value": "Sencore.Inc"
+        },
+        "isCurrent": {
+          "type": "boolean",
+          "value": false
+        },
+        "timePeriod": {
+          "type": "string",
+          "value": "2019 - 2021"
         }
       }
     }
@@ -240,33 +240,29 @@
     "data": {
       "type": "map",
       "fields": {
-        "employer": {
-          "type": "string",
-          "value": "University of Nebraska at Omaha"
+        "isCurrent": {
+          "type": "boolean",
+          "value": false
         },
         "position": {
           "type": "string",
           "value": "Graduate Research Assistant at University of Nebraska Omaha"
         },
+        "endDate": {
+          "type": "string",
+          "value": "2023-08-01"
+        },
         "shortDescription": {
           "type": "string",
           "value": "Designed and developed a HoloLens 2 Mixed Reality application that provides gait training for patients with gait disorders."
         },
-        "isCurrent": {
-          "type": "boolean",
-          "value": false
-        },
-        "startDate": {
+        "employer": {
           "type": "string",
-          "value": "2021-08-01"
+          "value": "University of Nebraska at Omaha"
         },
         "timePeriod": {
           "type": "string",
           "value": "2021 - 2023"
-        },
-        "endDate": {
-          "type": "string",
-          "value": "2023-08-01"
         },
         "points": {
           "type": "array",
@@ -297,6 +293,10 @@
             }
           ]
         },
+        "startDate": {
+          "type": "string",
+          "value": "2021-08-01"
+        },
         "id": {
           "type": "integer",
           "value": "5"
@@ -309,18 +309,6 @@
     "data": {
       "type": "map",
       "fields": {
-        "shortDescription": {
-          "type": "string",
-          "value": "I joined Election Systems and Software in September 2023 and feel fortunate to be part of an outstanding team of experts in various domains of software engineering. It has been a great learning experience for me to integrate my knowledge of back-end embedded programming with the new front-end technologies I've acquired since joining Election Systems. Currently, I am working with a team of 10 engineers on updating a legacy product line."
-        },
-        "isCurrent": {
-          "type": "boolean",
-          "value": true
-        },
-        "employer": {
-          "type": "string",
-          "value": "Election Systems and Software"
-        },
         "position": {
           "type": "string",
           "value": "Software Engineer at Election Systems and Software"
@@ -329,17 +317,17 @@
           "type": "integer",
           "value": "7"
         },
-        "timePeriod": {
+        "startDate": {
           "type": "string",
-          "value": "2023 - 2025"
+          "value": "2023-09-05"
         },
         "endDate": {
           "type": "string",
           "value": "present"
         },
-        "startDate": {
+        "employer": {
           "type": "string",
-          "value": "2023-09-05"
+          "value": "Election Systems and Software"
         },
         "points": {
           "type": "array",
@@ -369,6 +357,18 @@
               "value": "Utilized [Git] and [Jenkins] for version control and CICD Pipeline; [C#, C++, Typescript, .NET, Angular, NgRx, RxJs, Yocto,] and [Visual Studio] and [Nx Workspace] for a variety of projects; [Doxygen, CompoDoc], and [JIRA] to generate documentation and management of the software development life cycle."
             }
           ]
+        },
+        "isCurrent": {
+          "type": "boolean",
+          "value": true
+        },
+        "shortDescription": {
+          "type": "string",
+          "value": "I joined Election Systems and Software in September 2023 and feel fortunate to be part of an outstanding team of experts in various domains of software engineering. It has been a great learning experience for me to integrate my knowledge of back-end embedded programming with the new front-end technologies I've acquired since joining Election Systems. Currently, I am working with a team of 10 engineers on updating a legacy product line."
+        },
+        "timePeriod": {
+          "type": "string",
+          "value": "2023 - 2025"
         }
       }
     }
