@@ -87,7 +87,7 @@ A push to `main` deploys Hosting, Cloud Functions, and the Firestore and Storage
 - `FIREBASE_SERVICE_ACCOUNT`: JSON key for a service account that can deploy Hosting, Functions, and rules on `portfolio-c9b8e`.
 - `PORTFOLIO_PRODUCTION_ENVIRONMENT`: the full contents of `libs/environment/src/environment.ts`, including a non-empty `appCheckSiteKey`.
 
-The deploy job writes `functions/.env.portfolio-c9b8e` with an empty `GA4_PROPERTY_ID` so the non-interactive Functions deploy can proceed before the analytics dashboard is connected.
+The deploy job writes `functions/.env.portfolio-c9b8e` with `GA4_PROPERTY_ID=478384968`, the numeric Analytics property linked to this Firebase project. The `getSiteAnalytics` runtime service account also needs Viewer access on that property.
 
 App Check is not registered on the Firebase project yet. Before the first production deploy:
 
