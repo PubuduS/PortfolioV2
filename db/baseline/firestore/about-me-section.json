@@ -4,6 +4,31 @@
     "data": {
       "type": "map",
       "fields": {
+        "link": {
+          "type": "string",
+          "value": "https://www.youtube.com/watch?v=wX4gqdt23Ow"
+        },
+        "subHeadingIntro": {
+          "type": "string",
+          "value": "When I'm not coding my next project, I enjoy spending my time doing any on the following:"
+        },
+        "rightPoints": {
+          "type": "array",
+          "values": [
+            {
+              "type": "string",
+              "value": "I'm an avid fan of video games. Currently, I'm playing Apex Legends. If you're interested you can see my gameplays <<link>>"
+            },
+            {
+              "type": "string",
+              "value": "I'm eager to learn new technologies and new skills."
+            },
+            {
+              "type": "string",
+              "value": "I enjoy playing Chess."
+            }
+          ]
+        },
         "imageSrc": {
           "type": "string",
           "value": "storage://portfolio/about-me-section/profile/MyPhoto.webp"
@@ -25,34 +50,9 @@
             }
           ]
         },
-        "rightPoints": {
-          "type": "array",
-          "values": [
-            {
-              "type": "string",
-              "value": "I'm an avid fan of video games. Currently, I'm playing Apex Legends. If you're interested you can see my gameplays <<link>>"
-            },
-            {
-              "type": "string",
-              "value": "I'm eager to learn new technologies and new skills."
-            },
-            {
-              "type": "string",
-              "value": "I enjoy playing Chess."
-            }
-          ]
-        },
-        "link": {
-          "type": "string",
-          "value": "https://www.youtube.com/watch?v=wX4gqdt23Ow"
-        },
         "id": {
           "type": "integer",
           "value": "1"
-        },
-        "subHeadingIntro": {
-          "type": "string",
-          "value": "When I'm not coding my next project, I enjoy spending my time doing any on the following:"
         },
         "leftPoints": {
           "type": "array",

@@ -2,6 +2,8 @@
 
 .get-in-touchfull {
   @include section-shell($nocturne-navy);
+
+  min-block-size: 100vh;
 }
 
 h2 {

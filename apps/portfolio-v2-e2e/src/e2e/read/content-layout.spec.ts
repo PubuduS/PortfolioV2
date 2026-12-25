@@ -6,6 +6,17 @@ import {
 } from '../../support/network';
 
 /**
+ * Wait until the about photo has decoded so layout measurements use its real size.
+ * @param page Playwright page
+ */
+async function expectAboutPhotoLoaded(page: Page): Promise<void> {
+  await page.waitForFunction(() => {
+    const image = document.querySelector('.about-img img');
+    return image instanceof HTMLImageElement && image.complete && image.naturalWidth > 0;
+  });
+}
+
+/**
  * @param page Playwright page
  * @returns the page frame against the fixed header
  */
@@ -78,6 +89,7 @@ test.describe('education, about, and contact layout', () => {
     await page.setViewportSize({ width: 390, height: 800 });
     await page.goto('/content/aboutme');
     await expect(page.getByRole('heading', { name: 'ABOUT ME' })).toBeVisible();
+    await expectAboutPhotoLoaded(page);
     const box = await page.evaluate(() => {
       const photo = document.querySelector('.about-img')?.getBoundingClientRect();
       const heading = document.querySelector('h2')?.getBoundingClientRect();
@@ -100,6 +112,7 @@ test.describe('education, about, and contact layout', () => {
     await page.setViewportSize({ width: 1280, height: 800 });
     await page.goto('/content/aboutme');
     await expect(page.getByRole('heading', { name: 'ABOUT ME' })).toBeVisible();
+    await expectAboutPhotoLoaded(page);
     const box = await page.evaluate(() => {
       const photo = document.querySelector('.about-img img')?.getBoundingClientRect();
       const heading = document.querySelector('h2')?.getBoundingClientRect();

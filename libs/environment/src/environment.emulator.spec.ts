@@ -14,6 +14,10 @@ describe('emulator environment', () => {
     expect(environment.production).toBe(false);
   });
 
+  it('should leave App Check off for the emulator build', () => {
+    expect(environment.appCheckSiteKey ?? '').toBe('');
+  });
+
   describe('when listing emulator endpoints', () => {
     const endpoints = Object.entries(environment.emulators ?? {});
 

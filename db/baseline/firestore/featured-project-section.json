@@ -4,6 +4,26 @@
     "data": {
       "type": "map",
       "fields": {
+        "ssDisable": {
+          "type": "boolean",
+          "value": false
+        },
+        "tools": {
+          "type": "string",
+          "value": "C#, Unity, Visual Studio, Doxygen, GitHub, GitHub Actions, Jenkins, AWS S3, GitHub pages, OpenXR, MRTK"
+        },
+        "demoDisable": {
+          "type": "boolean",
+          "value": false
+        },
+        "id": {
+          "type": "integer",
+          "value": "1"
+        },
+        "screenshotURL": {
+          "type": "string",
+          "value": "storage://portfolio/project-screenshots/featured/ID-01-Screenshot.webp"
+        },
         "description": {
           "type": "string",
           "value": "A mixed reality, cross-platform application that provides gait training to patients."
@@ -12,17 +32,9 @@
           "type": "string",
           "value": "Gait Trainer"
         },
-        "ssDisable": {
+        "docDisable": {
           "type": "boolean",
           "value": false
-        },
-        "screenshotURL": {
-          "type": "string",
-          "value": "storage://portfolio/project-screenshots/featured/ID-01-Screenshot.webp"
-        },
-        "demoURL": {
-          "type": "string",
-          "value": "https://youtu.be/t9CPMqp_rRg"
         },
         "gitDisable": {
           "type": "boolean",
@@ -32,17 +44,9 @@
           "type": "string",
           "value": "storage://portfolio/featured-projects/ID-01-Image.webp"
         },
-        "demoDisable": {
-          "type": "boolean",
-          "value": false
-        },
-        "docDisable": {
-          "type": "boolean",
-          "value": false
-        },
-        "id": {
-          "type": "integer",
-          "value": "1"
+        "demoURL": {
+          "type": "string",
+          "value": "https://youtu.be/t9CPMqp_rRg"
         },
         "githubURL": {
           "type": "string",
@@ -51,10 +55,6 @@
         "documentationURL": {
           "type": "string",
           "value": "https://pubudus.github.io/Gait_Training/"
-        },
-        "tools": {
-          "type": "string",
-          "value": "C#, Unity, Visual Studio, Doxygen, GitHub, GitHub Actions, Jenkins, AWS S3, GitHub pages, OpenXR, MRTK"
         }
       }
     }
@@ -64,7 +64,23 @@
     "data": {
       "type": "map",
       "fields": {
-        "demoDisable": {
+        "id": {
+          "type": "integer",
+          "value": "2"
+        },
+        "imageURL": {
+          "type": "string",
+          "value": "storage://portfolio/featured-projects/ID-02-Image.webp"
+        },
+        "heading": {
+          "type": "string",
+          "value": "2D Farming Game"
+        },
+        "docDisable": {
+          "type": "boolean",
+          "value": false
+        },
+        "gitDisable": {
           "type": "boolean",
           "value": false
         },
@@ -72,49 +88,33 @@
           "type": "string",
           "value": "https://github.com/PubuduS/Farming_RPG"
         },
-        "imageURL": {
-          "type": "string",
-          "value": "storage://portfolio/featured-projects/ID-02-Image.webp"
-        },
-        "screenshotURL": {
-          "type": "string",
-          "value": "storage://portfolio/project-screenshots/featured/ID-02-Screenshot.webp"
-        },
-        "heading": {
-          "type": "string",
-          "value": "2D Farming Game"
-        },
         "documentationURL": {
           "type": "string",
           "value": "https://pubudus.github.io/Farming_RPG/"
-        },
-        "description": {
-          "type": "string",
-          "value": "A simple pixel farming game similar to Stardew Valley."
         },
         "tools": {
           "type": "string",
           "value": "C#, Unity, Visual Studio, Doxygen, GitHub, GitHub Actions, GitHub pages"
         },
-        "docDisable": {
-          "type": "boolean",
-          "value": false
+        "screenshotURL": {
+          "type": "string",
+          "value": "storage://portfolio/project-screenshots/featured/ID-02-Screenshot.webp"
+        },
+        "demoURL": {
+          "type": "string",
+          "value": "https://youtu.be/IkFDgCI8DBM"
         },
         "ssDisable": {
           "type": "boolean",
           "value": false
         },
-        "id": {
-          "type": "integer",
-          "value": "2"
-        },
-        "gitDisable": {
+        "demoDisable": {
           "type": "boolean",
           "value": false
         },
-        "demoURL": {
+        "description": {
           "type": "string",
-          "value": "https://youtu.be/IkFDgCI8DBM"
+          "value": "A simple pixel farming game similar to Stardew Valley."
         }
       }
     }
@@ -124,53 +124,53 @@
     "data": {
       "type": "map",
       "fields": {
-        "heading": {
-          "type": "string",
-          "value": "A centralized server authentication login"
-        },
-        "ssDisable": {
-          "type": "boolean",
-          "value": false
-        },
-        "documentationURL": {
-          "type": "string",
-          "value": ""
-        },
-        "tools": {
-          "type": "string",
-          "value": "C++, Tacacs, HTML, CSS, Python, Scons, Bash, Git, Gerrit, Subversion, Teamcity, Jira"
-        },
-        "description": {
-          "type": "string",
-          "value": "This feature provides centralized server-based authentication and login functionality for the Sencore MRD5800 product line and its sub-brands."
-        },
         "demoURL": {
           "type": "string",
           "value": "https://youtu.be/sx0_Yjl_cSQ"
-        },
-        "gitDisable": {
-          "type": "boolean",
-          "value": true
-        },
-        "imageURL": {
-          "type": "string",
-          "value": "storage://portfolio/featured-projects/ID-03-Image.webp"
-        },
-        "id": {
-          "type": "integer",
-          "value": "3"
         },
         "screenshotURL": {
           "type": "string",
           "value": "storage://portfolio/project-screenshots/featured/ID-03-Screenshot.webp"
         },
+        "githubURL": {
+          "type": "string",
+          "value": ""
+        },
+        "documentationURL": {
+          "type": "string",
+          "value": ""
+        },
+        "imageURL": {
+          "type": "string",
+          "value": "storage://portfolio/featured-projects/ID-03-Image.webp"
+        },
+        "tools": {
+          "type": "string",
+          "value": "C++, Tacacs, HTML, CSS, Python, Scons, Bash, Git, Gerrit, Subversion, Teamcity, Jira"
+        },
+        "id": {
+          "type": "integer",
+          "value": "3"
+        },
+        "heading": {
+          "type": "string",
+          "value": "A centralized server authentication login"
+        },
+        "description": {
+          "type": "string",
+          "value": "This feature provides centralized server-based authentication and login functionality for the Sencore MRD5800 product line and its sub-brands."
+        },
         "docDisable": {
           "type": "boolean",
           "value": true
         },
-        "githubURL": {
-          "type": "string",
-          "value": ""
+        "gitDisable": {
+          "type": "boolean",
+          "value": true
+        },
+        "ssDisable": {
+          "type": "boolean",
+          "value": false
         },
         "demoDisable": {
           "type": "boolean",

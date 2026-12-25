@@ -30,6 +30,8 @@ export interface AppEnvironment {
   firebase: FirebaseWebConfig;
   /** Key for the OpenWeather request. */
   openWeatherAPIKey: string;
+  /** reCAPTCHA Enterprise site key for App Check. Empty when App Check is off. */
+  appCheckSiteKey?: string;
   /** Whether this build is a production build. */
   production: boolean;
   /** Whether this build is a local development build. */

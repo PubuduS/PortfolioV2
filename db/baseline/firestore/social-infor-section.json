@@ -4,13 +4,13 @@
     "data": {
       "type": "map",
       "fields": {
-        "media": {
-          "type": "string",
-          "value": "https://www.linkedin.com/in/pubudu-wijesooriya/"
-        },
         "id": {
           "type": "integer",
           "value": "1"
+        },
+        "media": {
+          "type": "string",
+          "value": "https://www.linkedin.com/in/pubudu-wijesooriya/"
         },
         "mediaIcon": {
           "type": "string",
@@ -24,6 +24,10 @@
     "data": {
       "type": "map",
       "fields": {
+        "media": {
+          "type": "string",
+          "value": "https://github.com/PubuduS/"
+        },
         "mediaIcon": {
           "type": "string",
           "value": "fa-github"
@@ -31,10 +35,6 @@
         "id": {
           "type": "integer",
           "value": "2"
-        },
-        "media": {
-          "type": "string",
-          "value": "https://github.com/PubuduS/"
         }
       }
     }
@@ -44,17 +44,17 @@
     "data": {
       "type": "map",
       "fields": {
-        "media": {
+        "mediaIcon": {
           "type": "string",
-          "value": "mock.user@example.test"
+          "value": "fa-envelope"
         },
         "id": {
           "type": "integer",
           "value": "3"
         },
-        "mediaIcon": {
+        "media": {
           "type": "string",
-          "value": "fa-envelope"
+          "value": "mock.user@example.test"
         }
       }
     }

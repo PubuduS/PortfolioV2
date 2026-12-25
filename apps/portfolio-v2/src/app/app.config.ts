@@ -16,6 +16,11 @@ import {
   provideFirebaseApp,
 } from '@angular/fire/app';
 import {
+  initializeAppCheck,
+  provideAppCheck,
+  ReCaptchaEnterpriseProvider,
+} from '@angular/fire/app-check';
+import {
   getAnalytics,
   provideAnalytics,
   ScreenTrackingService,
@@ -80,6 +85,25 @@ function firebaseApp(): ReturnType<typeof getApp> {
   return getApp(authAppName(sessionTarget));
 }
 
+/**
+ * True when this build has a reCAPTCHA Enterprise key for App Check.
+ * @returns Whether App Check should start.
+ */
+function hasAppCheckSiteKey(): boolean {
+  return (environment.appCheckSiteKey ?? '').trim().length > 0;
+}
+
+/**
+ * Lets a local development build attest with a debug token.
+ * Production builds use the reCAPTCHA Enterprise provider only.
+ */
+function enableAppCheckDebugToken(): void {
+  const scope = globalThis as typeof globalThis & {
+    FIREBASE_APPCHECK_DEBUG_TOKEN?: boolean | string;
+  };
+  scope.FIREBASE_APPCHECK_DEBUG_TOKEN = true;
+}
+
 /** Providers that only make sense against the live project. */
 const liveOnlyProviders: Array<Provider | EnvironmentProviders> = emulators
   ? []
@@ -88,6 +112,19 @@ const liveOnlyProviders: Array<Provider | EnvironmentProviders> = emulators
     providePerformance(() => getPerformance(firebaseApp())),
     ScreenTrackingService,
     UserTrackingService,
+    ...(hasAppCheckSiteKey()
+      ? [
+        provideAppCheck(() => {
+          if (environment.development) {
+            enableAppCheckDebugToken();
+          }
+          return initializeAppCheck(firebaseApp(), {
+            provider: new ReCaptchaEnterpriseProvider(environment.appCheckSiteKey ?? ''),
+            isTokenAutoRefreshEnabled: true,
+          });
+        }),
+      ]
+      : []),
   ];
 
 /** Root providers for routing, Firebase, and the store. */
