@@ -78,6 +78,25 @@ npm run build
 
 The production build is written to `dist/apps/portfolio-v2`.
 
+## Hosting
+
+The live site is Firebase Hosting on project `portfolio-c9b8e`. Local emulators keep using the demo project `demo-portfolio-v2`.
+
+A push to `main` deploys Hosting, Cloud Functions, and the Firestore and Storage rules after the unit, lint, and e2e jobs pass. The deploy job needs two GitHub Actions secrets:
+
+- `FIREBASE_SERVICE_ACCOUNT`: JSON key for a service account that can deploy Hosting, Functions, and rules on `portfolio-c9b8e`.
+- `PORTFOLIO_PRODUCTION_ENVIRONMENT`: the full contents of `libs/environment/src/environment.ts`, including a non-empty `appCheckSiteKey`.
+
+App Check is not registered on the Firebase project yet. Before the first production deploy:
+
+1. Enable the Firebase App Check API and the reCAPTCHA Enterprise API on `portfolio-c9b8e`.
+2. Create a score-based reCAPTCHA Enterprise web key for `portfolio-c9b8e.web.app`, `portfolio-c9b8e.firebaseapp.com`, `www.pubudus.com`, and `pubudus.com`. Do not add `localhost` to that production key.
+3. In Firebase console, open App Check and register the web app with that key.
+4. Put the site key in `appCheckSiteKey` in both local environment files, and in the `PORTFOLIO_PRODUCTION_ENVIRONMENT` secret.
+5. For `npm run start:live` on localhost, register the debug token the browser prints. The development build turns the debug provider on.
+
+Callable functions reject requests without a valid App Check token. After the hosted site is sending verified tokens, turn on App Check enforcement for Cloud Firestore and Cloud Storage in the Firebase console.
+
 ## Scripts
 
 | Command | What it does |

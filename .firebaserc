@@ -1,5 +1,6 @@
 {
   "projects": {
-    "default": "demo-portfolio-v2"
+    "default": "demo-portfolio-v2",
+    "production": "portfolio-c9b8e"
   }
 }

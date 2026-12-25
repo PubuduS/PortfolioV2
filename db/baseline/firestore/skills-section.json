@@ -25,6 +25,23 @@
             }
           }
         },
+        "languagesCol1": {
+          "type": "map",
+          "fields": {
+            "C++": {
+              "type": "integer",
+              "value": "60"
+            },
+            "Angular": {
+              "type": "integer",
+              "value": "80"
+            },
+            "CSS": {
+              "type": "integer",
+              "value": "60"
+            }
+          }
+        },
         "software": {
           "type": "array",
           "values": [
@@ -50,9 +67,17 @@
             }
           ]
         },
+        "intro": {
+          "type": "string",
+          "value": "I've worked with a wide variety of programming languages. Here are a few technologies I have been working on recently"
+        },
         "leftSubHeading": {
           "type": "string",
           "value": "FRAMEWORKS AND ENGINES"
+        },
+        "toolHeading": {
+          "type": "string",
+          "value": "MOST FREQUENTLY USED TOOLS"
         },
         "rightSubHeading": {
           "type": "string",
@@ -82,31 +107,6 @@
               "value": "STL"
             }
           ]
-        },
-        "languagesCol1": {
-          "type": "map",
-          "fields": {
-            "C++": {
-              "type": "integer",
-              "value": "60"
-            },
-            "Angular": {
-              "type": "integer",
-              "value": "80"
-            },
-            "CSS": {
-              "type": "integer",
-              "value": "60"
-            }
-          }
-        },
-        "intro": {
-          "type": "string",
-          "value": "I've worked with a wide variety of programming languages. Here are a few technologies I have been working on recently"
-        },
-        "toolHeading": {
-          "type": "string",
-          "value": "MOST FREQUENTLY USED TOOLS"
         }
       }
     }

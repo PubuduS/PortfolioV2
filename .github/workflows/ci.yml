@@ -267,6 +267,57 @@ jobs:
         with:
           path: documentation
 
+  deploy:
+    name: Deploy to Firebase
+    needs: [unit-and-lint, e2e]
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && needs.unit-and-lint.result == 'success' && needs.e2e.result == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22.23.4
+          cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            functions/package-lock.json
+
+      - name: Use npm 12.2.1
+        run: npm install -g npm@12.2.1
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Install Cloud Functions dependencies
+        working-directory: functions
+        run: npm ci
+
+      - name: Write the production environment
+        env:
+          PORTFOLIO_PRODUCTION_ENVIRONMENT: ${{ secrets.PORTFOLIO_PRODUCTION_ENVIRONMENT }}
+        run: npx tsx tools/hosting/write-production-environment.ts
+
+      - name: Write the Firebase service account
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+        run: |
+          if [ -z "$FIREBASE_SERVICE_ACCOUNT" ]; then
+            echo "FIREBASE_SERVICE_ACCOUNT is not set."
+            exit 1
+          fi
+          printf '%s' "$FIREBASE_SERVICE_ACCOUNT" > "$RUNNER_TEMP/firebase-service-account.json"
+          echo "GOOGLE_APPLICATION_CREDENTIALS=$RUNNER_TEMP/firebase-service-account.json" >> "$GITHUB_ENV"
+
+      - name: Build the production site
+        run: npm run build
+
+      - name: Deploy Hosting, Functions, and rules
+        run: npx firebase deploy --project production --only hosting,functions,firestore:rules,storage --non-interactive
+
   pages:
     name: Publish Compodoc
     needs: compodoc

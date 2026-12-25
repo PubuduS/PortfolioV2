@@ -10,18 +10,6 @@
             {
               "type": "map",
               "fields": {
-                "uploadedAt": {
-                  "type": "string",
-                  "value": "2026-10-31T00:00:00.000Z"
-                },
-                "downloadUrl": {
-                  "type": "string",
-                  "value": "storage://portfolio/documents/cover-letter/1730000000000-000001.docx"
-                },
-                "pendingDeletes": {
-                  "type": "array",
-                  "values": []
-                },
                 "storagePath": {
                   "type": "string",
                   "value": "portfolio/documents/cover-letter/1730000000000-000001.docx"
@@ -29,6 +17,18 @@
                 "id": {
                   "type": "string",
                   "value": "1730000000000-000001"
+                },
+                "downloadUrl": {
+                  "type": "string",
+                  "value": "storage://portfolio/documents/cover-letter/1730000000000-000001.docx"
+                },
+                "uploadedAt": {
+                  "type": "string",
+                  "value": "2026-10-31T00:00:00.000Z"
+                },
+                "pendingDeletes": {
+                  "type": "array",
+                  "values": []
                 }
               }
             }
@@ -48,25 +48,25 @@
             {
               "type": "map",
               "fields": {
-                "downloadUrl": {
+                "uploadedAt": {
                   "type": "string",
-                  "value": "storage://portfolio/documents/resume/resume-1730000000000-000001.pdf"
+                  "value": "2026-10-31T00:00:00.000Z"
                 },
                 "id": {
                   "type": "string",
                   "value": "1730000000000-000001"
                 },
+                "pendingDeletes": {
+                  "type": "array",
+                  "values": []
+                },
                 "storagePath": {
                   "type": "string",
                   "value": "portfolio/documents/resume/resume-1730000000000-000001.pdf"
                 },
-                "uploadedAt": {
+                "downloadUrl": {
                   "type": "string",
-                  "value": "2026-10-31T00:00:00.000Z"
-                },
-                "pendingDeletes": {
-                  "type": "array",
-                  "values": []
+                  "value": "storage://portfolio/documents/resume/resume-1730000000000-000001.pdf"
                 }
               }
             }

@@ -4,34 +4,6 @@
     "data": {
       "type": "map",
       "fields": {
-        "shortDescription": {
-          "type": "string",
-          "value": "Engineered an inventory control software for Sapna, a small business in Sri Lanka, to streamline inventory management processes."
-        },
-        "startDate": {
-          "type": "string",
-          "value": "2013-12-31"
-        },
-        "endDate": {
-          "type": "string",
-          "value": "2015-02-28"
-        },
-        "timePeriod": {
-          "type": "string",
-          "value": "2013 - 2015"
-        },
-        "position": {
-          "type": "string",
-          "value": "Software Engineer (JAVA) Java Institute"
-        },
-        "isCurrent": {
-          "type": "boolean",
-          "value": false
-        },
-        "employer": {
-          "type": "string",
-          "value": "Java Institute"
-        },
         "id": {
           "type": "integer",
           "value": "1"
@@ -48,6 +20,34 @@
               "value": "Enhanced my working knowledge of SQL and Java tools, as well as OOP concepts, through completion of project tasks."
             }
           ]
+        },
+        "startDate": {
+          "type": "string",
+          "value": "2013-12-31"
+        },
+        "timePeriod": {
+          "type": "string",
+          "value": "2013 - 2015"
+        },
+        "endDate": {
+          "type": "string",
+          "value": "2015-02-28"
+        },
+        "shortDescription": {
+          "type": "string",
+          "value": "Engineered an inventory control software for Sapna, a small business in Sri Lanka, to streamline inventory management processes."
+        },
+        "position": {
+          "type": "string",
+          "value": "Software Engineer (JAVA) Java Institute"
+        },
+        "employer": {
+          "type": "string",
+          "value": "Java Institute"
+        },
+        "isCurrent": {
+          "type": "boolean",
+          "value": false
         }
       }
     }
@@ -64,6 +64,22 @@
         "shortDescription": {
           "type": "string",
           "value": "Help with day to day operations of the student cafeteria"
+        },
+        "id": {
+          "type": "integer",
+          "value": "2"
+        },
+        "startDate": {
+          "type": "string",
+          "value": "2018-01-01"
+        },
+        "employer": {
+          "type": "string",
+          "value": "Larson Commons"
+        },
+        "position": {
+          "type": "string",
+          "value": "Student Worker (Part-Time) at Larson Commons"
         },
         "points": {
           "type": "array",
@@ -86,29 +102,13 @@
             }
           ]
         },
-        "startDate": {
-          "type": "string",
-          "value": "2018-01-01"
-        },
-        "id": {
-          "type": "integer",
-          "value": "2"
+        "isCurrent": {
+          "type": "boolean",
+          "value": false
         },
         "endDate": {
           "type": "string",
           "value": "2019-03-01"
-        },
-        "employer": {
-          "type": "string",
-          "value": "Larson Commons"
-        },
-        "position": {
-          "type": "string",
-          "value": "Student Worker (Part-Time) at Larson Commons"
-        },
-        "isCurrent": {
-          "type": "boolean",
-          "value": false
         }
       }
     }
@@ -118,10 +118,6 @@
     "data": {
       "type": "map",
       "fields": {
-        "shortDescription": {
-          "type": "string",
-          "value": "This is my senior capstone project for final year in South Dakota State University."
-        },
         "endDate": {
           "type": "string",
           "value": "2019-08-01"
@@ -129,6 +125,10 @@
         "isCurrent": {
           "type": "boolean",
           "value": false
+        },
+        "shortDescription": {
+          "type": "string",
+          "value": "This is my senior capstone project for final year in South Dakota State University."
         },
         "points": {
           "type": "array",
@@ -147,25 +147,25 @@
             }
           ]
         },
-        "startDate": {
-          "type": "string",
-          "value": "2018-01-01"
+        "id": {
+          "type": "integer",
+          "value": "3"
         },
         "employer": {
           "type": "string",
           "value": "Peace Lutheran Early Childhood Center"
         },
-        "timePeriod": {
-          "type": "string",
-          "value": "2018 - 2019"
-        },
         "position": {
           "type": "string",
           "value": "Part-Time Web Developer at Peace Lutheran Early Childhood Center."
         },
-        "id": {
-          "type": "integer",
-          "value": "3"
+        "startDate": {
+          "type": "string",
+          "value": "2018-01-01"
+        },
+        "timePeriod": {
+          "type": "string",
+          "value": "2018 - 2019"
         }
       }
     }
@@ -175,25 +175,9 @@
     "data": {
       "type": "map",
       "fields": {
-        "id": {
-          "type": "integer",
-          "value": "4"
-        },
-        "shortDescription": {
-          "type": "string",
-          "value": "Contributed to the development and optimization of Sencore MRD5800 and MRD7000 advanced modular decoder product lines, as well as associated sub-brands."
-        },
-        "startDate": {
-          "type": "string",
-          "value": "2019-09-01"
-        },
-        "endDate": {
-          "type": "string",
-          "value": "2021-02-01"
-        },
-        "position": {
-          "type": "string",
-          "value": "Software Engineer (C++) Sencore.Inc"
+        "isCurrent": {
+          "type": "boolean",
+          "value": false
         },
         "points": {
           "type": "array",
@@ -220,13 +204,29 @@
             }
           ]
         },
+        "position": {
+          "type": "string",
+          "value": "Software Engineer (C++) Sencore.Inc"
+        },
         "employer": {
           "type": "string",
           "value": "Sencore.Inc"
         },
-        "isCurrent": {
-          "type": "boolean",
-          "value": false
+        "id": {
+          "type": "integer",
+          "value": "4"
+        },
+        "startDate": {
+          "type": "string",
+          "value": "2019-09-01"
+        },
+        "endDate": {
+          "type": "string",
+          "value": "2021-02-01"
+        },
+        "shortDescription": {
+          "type": "string",
+          "value": "Contributed to the development and optimization of Sencore MRD5800 and MRD7000 advanced modular decoder product lines, as well as associated sub-brands."
         },
         "timePeriod": {
           "type": "string",
@@ -240,26 +240,6 @@
     "data": {
       "type": "map",
       "fields": {
-        "isCurrent": {
-          "type": "boolean",
-          "value": false
-        },
-        "position": {
-          "type": "string",
-          "value": "Graduate Research Assistant at University of Nebraska Omaha"
-        },
-        "endDate": {
-          "type": "string",
-          "value": "2023-08-01"
-        },
-        "shortDescription": {
-          "type": "string",
-          "value": "Designed and developed a HoloLens 2 Mixed Reality application that provides gait training for patients with gait disorders."
-        },
-        "employer": {
-          "type": "string",
-          "value": "University of Nebraska at Omaha"
-        },
         "timePeriod": {
           "type": "string",
           "value": "2021 - 2023"
@@ -293,9 +273,29 @@
             }
           ]
         },
+        "shortDescription": {
+          "type": "string",
+          "value": "Designed and developed a HoloLens 2 Mixed Reality application that provides gait training for patients with gait disorders."
+        },
         "startDate": {
           "type": "string",
           "value": "2021-08-01"
+        },
+        "endDate": {
+          "type": "string",
+          "value": "2023-08-01"
+        },
+        "isCurrent": {
+          "type": "boolean",
+          "value": false
+        },
+        "employer": {
+          "type": "string",
+          "value": "University of Nebraska at Omaha"
+        },
+        "position": {
+          "type": "string",
+          "value": "Graduate Research Assistant at University of Nebraska Omaha"
         },
         "id": {
           "type": "integer",
@@ -309,25 +309,13 @@
     "data": {
       "type": "map",
       "fields": {
-        "position": {
+        "timePeriod": {
           "type": "string",
-          "value": "Software Engineer at Election Systems and Software"
-        },
-        "id": {
-          "type": "integer",
-          "value": "7"
-        },
-        "startDate": {
-          "type": "string",
-          "value": "2023-09-05"
+          "value": "2023 - 2025"
         },
         "endDate": {
           "type": "string",
           "value": "present"
-        },
-        "employer": {
-          "type": "string",
-          "value": "Election Systems and Software"
         },
         "points": {
           "type": "array",
@@ -366,9 +354,21 @@
           "type": "string",
           "value": "I joined Election Systems and Software in September 2023 and feel fortunate to be part of an outstanding team of experts in various domains of software engineering. It has been a great learning experience for me to integrate my knowledge of back-end embedded programming with the new front-end technologies I've acquired since joining Election Systems. Currently, I am working with a team of 10 engineers on updating a legacy product line."
         },
-        "timePeriod": {
+        "employer": {
           "type": "string",
-          "value": "2023 - 2025"
+          "value": "Election Systems and Software"
+        },
+        "position": {
+          "type": "string",
+          "value": "Software Engineer at Election Systems and Software"
+        },
+        "id": {
+          "type": "integer",
+          "value": "7"
+        },
+        "startDate": {
+          "type": "string",
+          "value": "2023-09-05"
         }
       }
     }

@@ -4,37 +4,37 @@
     "data": {
       "type": "map",
       "fields": {
-        "id": {
-          "type": "integer",
-          "value": "1"
-        },
-        "organization": {
+        "title": {
           "type": "string",
-          "value": "Coursera"
-        },
-        "credentialID": {
-          "type": "string",
-          "value": "R7P6PNDABS9V"
-        },
-        "certificateURL": {
-          "type": "string",
-          "value": "https://www.coursera.org/account/accomplishments/certificate/R7P6PNDABS9V"
-        },
-        "completedDate": {
-          "type": "string",
-          "value": "08/09/2019"
+          "value": "Neural Network and Deep Learning"
         },
         "certification": {
           "type": "string",
           "value": "Here"
         },
-        "title": {
+        "credentialID": {
           "type": "string",
-          "value": "Neural Network and Deep Learning"
+          "value": "R7P6PNDABS9V"
+        },
+        "organization": {
+          "type": "string",
+          "value": "Coursera"
+        },
+        "id": {
+          "type": "integer",
+          "value": "1"
+        },
+        "completedDate": {
+          "type": "string",
+          "value": "08/09/2019"
         },
         "description": {
           "type": "string",
           "value": "This is a introductory level course about deep learning."
+        },
+        "certificateURL": {
+          "type": "string",
+          "value": "https://www.coursera.org/account/accomplishments/certificate/R7P6PNDABS9V"
         }
       }
     }
@@ -44,6 +44,18 @@
     "data": {
       "type": "map",
       "fields": {
+        "certificateURL": {
+          "type": "string",
+          "value": ""
+        },
+        "completedDate": {
+          "type": "string",
+          "value": "In progress"
+        },
+        "description": {
+          "type": "string",
+          "value": "This is a course about 2D game development with C#."
+        },
         "organization": {
           "type": "string",
           "value": "Udemy"
@@ -51,10 +63,6 @@
         "credentialID": {
           "type": "string",
           "value": "None"
-        },
-        "completedDate": {
-          "type": "string",
-          "value": "In progress"
         },
         "certification": {
           "type": "string",
@@ -64,17 +72,9 @@
           "type": "string",
           "value": "Game Development with Unity"
         },
-        "certificateURL": {
-          "type": "string",
-          "value": ""
-        },
         "id": {
           "type": "integer",
           "value": "2"
-        },
-        "description": {
-          "type": "string",
-          "value": "This is a course about 2D game development with C#."
         }
       }
     }
@@ -84,10 +84,6 @@
     "data": {
       "type": "map",
       "fields": {
-        "description": {
-          "type": "string",
-          "value": "This is a introductory level course about web development."
-        },
         "organization": {
           "type": "string",
           "value": "Udemy"
@@ -95,6 +91,18 @@
         "credentialID": {
           "type": "string",
           "value": "None"
+        },
+        "certification": {
+          "type": "string",
+          "value": "In Progress"
+        },
+        "title": {
+          "type": "string",
+          "value": "Web Development Bootcamp"
+        },
+        "completedDate": {
+          "type": "string",
+          "value": "In progress"
         },
         "certificateURL": {
           "type": "string",
@@ -104,17 +112,9 @@
           "type": "integer",
           "value": "3"
         },
-        "title": {
+        "description": {
           "type": "string",
-          "value": "Web Development Bootcamp"
-        },
-        "certification": {
-          "type": "string",
-          "value": "In Progress"
-        },
-        "completedDate": {
-          "type": "string",
-          "value": "In progress"
+          "value": "This is a introductory level course about web development."
         }
       }
     }
@@ -124,37 +124,37 @@
     "data": {
       "type": "map",
       "fields": {
-        "description": {
-          "type": "string",
-          "value": "This is a Coursera course offered by University of California San Diego."
-        },
-        "title": {
-          "type": "string",
-          "value": "Object Oriented Programming in Java"
-        },
-        "credentialID": {
-          "type": "string",
-          "value": "64EPBBAFEWYL"
+        "id": {
+          "type": "integer",
+          "value": "4"
         },
         "organization": {
           "type": "string",
           "value": "Coursera"
         },
-        "certification": {
+        "credentialID": {
           "type": "string",
-          "value": "Here"
+          "value": "64EPBBAFEWYL"
         },
         "completedDate": {
           "type": "string",
           "value": "02/09/2020"
         },
+        "certification": {
+          "type": "string",
+          "value": "Here"
+        },
+        "title": {
+          "type": "string",
+          "value": "Object Oriented Programming in Java"
+        },
         "certificateURL": {
           "type": "string",
           "value": "https://www.coursera.org/account/accomplishments/certificate/64EPBBAFEWYL"
         },
-        "id": {
-          "type": "integer",
-          "value": "4"
+        "description": {
+          "type": "string",
+          "value": "This is a Coursera course offered by University of California San Diego."
         }
       }
     }
@@ -164,9 +164,9 @@
     "data": {
       "type": "map",
       "fields": {
-        "title": {
-          "type": "string",
-          "value": "AWS Certified Cloud Practitioner"
+        "id": {
+          "type": "integer",
+          "value": "5"
         },
         "description": {
           "type": "string",
@@ -184,17 +184,17 @@
           "type": "string",
           "value": "In Progress"
         },
-        "id": {
-          "type": "integer",
-          "value": "5"
-        },
-        "certificateURL": {
+        "title": {
           "type": "string",
-          "value": ""
+          "value": "AWS Certified Cloud Practitioner"
         },
         "completedDate": {
           "type": "string",
           "value": "In progress"
+        },
+        "certificateURL": {
+          "type": "string",
+          "value": ""
         }
       }
     }
@@ -208,18 +208,6 @@
           "type": "string",
           "value": "04/26/2023"
         },
-        "organization": {
-          "type": "string",
-          "value": "Udemy"
-        },
-        "credentialID": {
-          "type": "string",
-          "value": "e2be974d7844"
-        },
-        "certification": {
-          "type": "string",
-          "value": "Here"
-        },
         "id": {
           "type": "integer",
           "value": "6"
@@ -227,6 +215,18 @@
         "certificateURL": {
           "type": "string",
           "value": "https://www.udemy.com/certificate/UC-ecab9d2a-2f1c-4eab-856c-e2be974d7844/"
+        },
+        "certification": {
+          "type": "string",
+          "value": "Here"
+        },
+        "credentialID": {
+          "type": "string",
+          "value": "e2be974d7844"
+        },
+        "organization": {
+          "type": "string",
+          "value": "Udemy"
         },
         "title": {
           "type": "string",
@@ -244,21 +244,13 @@
     "data": {
       "type": "map",
       "fields": {
-        "certification": {
-          "type": "string",
-          "value": "Here"
-        },
-        "id": {
-          "type": "integer",
-          "value": "7"
-        },
-        "completedDate": {
-          "type": "string",
-          "value": "02/21/2024"
-        },
         "description": {
           "type": "string",
           "value": "This is a professional certification from by Angular Training"
+        },
+        "certificateURL": {
+          "type": "string",
+          "value": "https://interstate21.com/certificate/?code=5A20CF0"
         },
         "credentialID": {
           "type": "string",
@@ -268,13 +260,21 @@
           "type": "string",
           "value": "Angular Training"
         },
+        "completedDate": {
+          "type": "string",
+          "value": "02/21/2024"
+        },
         "title": {
           "type": "string",
           "value": "Angular Level 1 Certification"
         },
-        "certificateURL": {
+        "certification": {
           "type": "string",
-          "value": "https://interstate21.com/certificate/?code=5A20CF0"
+          "value": "Here"
+        },
+        "id": {
+          "type": "integer",
+          "value": "7"
         }
       }
     }

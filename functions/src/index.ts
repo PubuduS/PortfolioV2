@@ -49,6 +49,9 @@ let analyticsCache: AnalyticsCache | null = null;
 
 let analyticsClient: AnalyticsDataClient | null = null;
 
+/** Live callables require App Check. The emulator app does not mint tokens. */
+const shouldEnforceAppCheck = process.env['FUNCTIONS_EMULATOR'] !== 'true';
+
 /**
  * Sends one contact-form message to the site owner.
  * The recipient and subject prefix are fixed. Quota is reserved before any mail is sent.
@@ -62,6 +65,7 @@ export const sendContactMessage = onCall(
     timeoutSeconds: 20,
     memory: '256MiB',
     secrets: [gmailAppPassword],
+    enforceAppCheck: shouldEnforceAppCheck,
   },
   async (request) => {
     const emulator = process.env['FUNCTIONS_EMULATOR'] === 'true';
@@ -147,6 +151,7 @@ export const getSiteAnalytics = onCall(
     concurrency: 20,
     timeoutSeconds: 60,
     memory: '256MiB',
+    enforceAppCheck: shouldEnforceAppCheck,
   },
   async (request): Promise<SiteAnalyticsReport> => {
     if (!isAnalyticsAdmin(request.auth)) {

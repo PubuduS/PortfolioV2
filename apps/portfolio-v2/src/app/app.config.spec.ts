@@ -1,4 +1,5 @@
 import { type ApplicationConfig } from '@angular/core';
+import { initializeAppCheck } from '@angular/fire/app-check';
 import { getAnalytics } from '@angular/fire/analytics'
 import {
   getApp,
@@ -137,6 +138,19 @@ jest.mock('@angular/fire/functions', () => {
   };
 });
 
+jest.mock('@angular/fire/app-check', () => {
+  const actual = jest.requireActual('@angular/fire/app-check');
+  return {
+    ...actual,
+    initializeAppCheck: jest.fn(() => ({ name: 'app-check' })),
+    provideAppCheck: (factory: () => unknown) => {
+      mockFactories.push(factory);
+      return [];
+    },
+    ReCaptchaEnterpriseProvider: jest.fn().mockImplementation((siteKey: string) => ({ siteKey })),
+  };
+});
+
 jest.mock('@angular/fire/analytics', () => {
   const actual = jest.requireActual('@angular/fire/analytics');
   return {
@@ -251,6 +265,20 @@ describe('appConfig', () => {
       expect(getAnalytics).toHaveBeenCalledWith({ name: 'firebase-app' });
       expect(getDatabase).not.toHaveBeenCalled();
       expect(getPerformance).toHaveBeenCalledWith({ name: 'firebase-app' });
+      expect(initializeAppCheck).not.toHaveBeenCalled();
+    });
+
+    it('should start App Check when the live build has a site key', async () => {
+      const live = {
+        ...mockEnvironment.current,
+        appCheckSiteKey: 'recaptcha-site-key',
+      };
+      await loadConfig(live);
+
+      expect(initializeAppCheck).toHaveBeenCalledWith(
+        { name: 'firebase-app' },
+        expect.objectContaining({ isTokenAutoRefreshEnabled: true }),
+      );
     });
   });
 
@@ -285,6 +313,7 @@ describe('appConfig', () => {
         emulators.functions.port,
       );
       expect(getAnalytics).not.toHaveBeenCalled();
+      expect(initializeAppCheck).not.toHaveBeenCalled();
       expect(getDatabase).not.toHaveBeenCalled();
       expect(getPerformance).not.toHaveBeenCalled();
       expect(getStorage).toHaveBeenCalled();

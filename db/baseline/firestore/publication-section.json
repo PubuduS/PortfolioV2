@@ -4,41 +4,41 @@
     "data": {
       "type": "map",
       "fields": {
-        "downloadUrl": {
+        "btnMoreDisable": {
+          "type": "boolean",
+          "value": false
+        },
+        "shortDesc": {
           "type": "string",
-          "value": "storage://portfolio/publications/papers/ID-01-Paper.pdf"
+          "value": "The paper investigates the use of Augmented Reality (AR) in biomechanics through ARWalker, an application enabling participants, especially older adults and those with diseases, to synchronize their gait with virtual companions, ultimately reducing the risk of falls."
         },
         "imageUrl": {
           "type": "string",
           "value": "storage://portfolio/publications/publication-card-images/ID-01-Image.webp"
         },
-        "subTitle": {
-          "type": "string",
-          "value": "Gait Rehabilitation, Mixed Reality, HoloLens 2"
-        },
         "btnDownloadDisable": {
           "type": "boolean",
           "value": false
         },
-        "title": {
+        "subTitle": {
           "type": "string",
-          "value": "ARWalker"
-        },
-        "btnMoreDisable": {
-          "type": "boolean",
-          "value": false
-        },
-        "id": {
-          "type": "integer",
-          "value": "1"
+          "value": "Gait Rehabilitation, Mixed Reality, HoloLens 2"
         },
         "downloadFileName": {
           "type": "string",
           "value": "ARWalker"
         },
-        "shortDesc": {
+        "title": {
           "type": "string",
-          "value": "The paper investigates the use of Augmented Reality (AR) in biomechanics through ARWalker, an application enabling participants, especially older adults and those with diseases, to synchronize their gait with virtual companions, ultimately reducing the risk of falls."
+          "value": "ARWalker"
+        },
+        "downloadUrl": {
+          "type": "string",
+          "value": "storage://portfolio/publications/papers/ID-01-Paper.pdf"
+        },
+        "id": {
+          "type": "integer",
+          "value": "1"
         }
       }
     }
@@ -48,9 +48,25 @@
     "data": {
       "type": "map",
       "fields": {
+        "subTitle": {
+          "type": "string",
+          "value": "System Analysis, Mixed Reality, HoloLens 2"
+        },
         "shortDesc": {
           "type": "string",
           "value": "This paper investigates the landscape of Augmented Reality (AR) applications based on Head-Mounted Displays (HMDs), particularly focusing on those available on the Microsoft Hololens application store, examining their characteristics and system performance to provide valuable insights to the research community."
+        },
+        "imageUrl": {
+          "type": "string",
+          "value": "storage://portfolio/publications/publication-card-images/ID-02-Image.webp"
+        },
+        "btnDownloadDisable": {
+          "type": "boolean",
+          "value": false
+        },
+        "id": {
+          "type": "integer",
+          "value": "2"
         },
         "downloadFileName": {
           "type": "string",
@@ -60,29 +76,13 @@
           "type": "string",
           "value": "A Study of the Hololens Application Store"
         },
-        "downloadUrl": {
-          "type": "string",
-          "value": "storage://portfolio/publications/papers/ID-02-Paper.pdf"
-        },
-        "btnDownloadDisable": {
-          "type": "boolean",
-          "value": false
-        },
-        "subTitle": {
-          "type": "string",
-          "value": "System Analysis, Mixed Reality, HoloLens 2"
-        },
-        "id": {
-          "type": "integer",
-          "value": "2"
-        },
         "btnMoreDisable": {
           "type": "boolean",
           "value": false
         },
-        "imageUrl": {
+        "downloadUrl": {
           "type": "string",
-          "value": "storage://portfolio/publications/publication-card-images/ID-02-Image.webp"
+          "value": "storage://portfolio/publications/papers/ID-02-Paper.pdf"
         }
       }
     }
@@ -92,25 +92,13 @@
     "data": {
       "type": "map",
       "fields": {
-        "title": {
-          "type": "string",
-          "value": "Gait Rehabillitation with Mixed Reality"
-        },
-        "shortDesc": {
-          "type": "string",
-          "value": "This study introduces two portable mixed reality systems for gait training in individuals with gait disabilities, employing an avatar-based approach backed by the proteus effect and complexity matching theories, as well as a system using rhythmic visual cues through a moving bar, with promising pilot study results and ongoing large-scale human trials to evaluate their effectiveness in restoring gait patterns."
-        },
         "btnMoreDisable": {
           "type": "boolean",
           "value": false
         },
-        "downloadFileName": {
+        "title": {
           "type": "string",
-          "value": "Thesis"
-        },
-        "id": {
-          "type": "integer",
-          "value": "3"
+          "value": "Gait Rehabillitation with Mixed Reality"
         },
         "imageUrl": {
           "type": "string",
@@ -120,13 +108,25 @@
           "type": "string",
           "value": "Gait Rehabilitation, Mixed Reality, HoloLens 2"
         },
-        "btnDownloadDisable": {
-          "type": "boolean",
-          "value": false
-        },
         "downloadUrl": {
           "type": "string",
           "value": "storage://portfolio/publications/papers/ID-03-Paper.pdf"
+        },
+        "shortDesc": {
+          "type": "string",
+          "value": "This study introduces two portable mixed reality systems for gait training in individuals with gait disabilities, employing an avatar-based approach backed by the proteus effect and complexity matching theories, as well as a system using rhythmic visual cues through a moving bar, with promising pilot study results and ongoing large-scale human trials to evaluate their effectiveness in restoring gait patterns."
+        },
+        "id": {
+          "type": "integer",
+          "value": "3"
+        },
+        "downloadFileName": {
+          "type": "string",
+          "value": "Thesis"
+        },
+        "btnDownloadDisable": {
+          "type": "boolean",
+          "value": false
         }
       }
     }
