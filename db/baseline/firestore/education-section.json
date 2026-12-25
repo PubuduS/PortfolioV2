@@ -8,37 +8,37 @@
           "type": "string",
           "value": "2014 - 2016"
         },
-        "graduated": {
+        "extra": {
           "type": "string",
-          "value": "Transfered to South Dakota State University in Fall 2016"
-        },
-        "credits": {
-          "type": "string",
-          "value": "79/60"
-        },
-        "id": {
-          "type": "integer",
-          "value": "1"
-        },
-        "degree": {
-          "type": "string",
-          "value": "ASSOCIATE DEGREE IN COMPUTER SCIENCE"
-        },
-        "title": {
-          "type": "string",
-          "value": "American College of Higher Education associated with Broward College"
-        },
-        "gpa": {
-          "type": "string",
-          "value": "3.84"
+          "value": "Summer 2015"
         },
         "awards": {
           "type": "string",
           "value": "Fall 2014, Spring 2015, Fall 2015, Spring 2016"
         },
-        "extra": {
+        "credits": {
           "type": "string",
-          "value": "Summer 2015"
+          "value": "79/60"
+        },
+        "graduated": {
+          "type": "string",
+          "value": "Transfered to South Dakota State University in Fall 2016"
+        },
+        "gpa": {
+          "type": "string",
+          "value": "3.84"
+        },
+        "title": {
+          "type": "string",
+          "value": "American College of Higher Education associated with Broward College"
+        },
+        "degree": {
+          "type": "string",
+          "value": "ASSOCIATE DEGREE IN COMPUTER SCIENCE"
+        },
+        "id": {
+          "type": "integer",
+          "value": "1"
         }
       }
     }
@@ -48,41 +48,41 @@
     "data": {
       "type": "map",
       "fields": {
-        "extra": {
-          "type": "string",
-          "value": ""
-        },
-        "degree": {
-          "type": "string",
-          "value": "BACHELOR OF SCIENCE (BSc) IN COMPUTER SCIENCE"
-        },
-        "gpa": {
-          "type": "string",
-          "value": "3.537"
-        },
-        "id": {
-          "type": "integer",
-          "value": "2"
-        },
         "graduated": {
           "type": "string",
           "value": "04th of May 2019"
         },
-        "period": {
+        "awards": {
           "type": "string",
-          "value": "2016 - 2019"
-        },
-        "credits": {
-          "type": "string",
-          "value": "149/120"
+          "value": "Spring 2019"
         },
         "title": {
           "type": "string",
           "value": "South Dakota State University"
         },
-        "awards": {
+        "period": {
           "type": "string",
-          "value": "Spring 2019"
+          "value": "2016 - 2019"
+        },
+        "gpa": {
+          "type": "string",
+          "value": "3.537"
+        },
+        "degree": {
+          "type": "string",
+          "value": "BACHELOR OF SCIENCE (BSc) IN COMPUTER SCIENCE"
+        },
+        "extra": {
+          "type": "string",
+          "value": ""
+        },
+        "id": {
+          "type": "integer",
+          "value": "2"
+        },
+        "credits": {
+          "type": "string",
+          "value": "149/120"
         }
       }
     }
@@ -92,41 +92,41 @@
     "data": {
       "type": "map",
       "fields": {
-        "graduated": {
+        "credits": {
           "type": "string",
-          "value": "19th of May 2023"
-        },
-        "extra": {
-          "type": "string",
-          "value": ""
-        },
-        "awards": {
-          "type": "string",
-          "value": "GRACA grant"
+          "value": "30/30"
         },
         "degree": {
           "type": "string",
           "value": "MASTER OF SCIENCE (MSc) IN COMPUTER SCIENCE"
         },
-        "period": {
-          "type": "string",
-          "value": "2021 - 2023"
-        },
         "id": {
           "type": "integer",
           "value": "3"
+        },
+        "title": {
+          "type": "string",
+          "value": "University of Nebraska at Omaha"
+        },
+        "awards": {
+          "type": "string",
+          "value": "GRACA grant"
+        },
+        "extra": {
+          "type": "string",
+          "value": ""
         },
         "gpa": {
           "type": "string",
           "value": "3.952"
         },
-        "credits": {
+        "graduated": {
           "type": "string",
-          "value": "30/30"
+          "value": "19th of May 2023"
         },
-        "title": {
+        "period": {
           "type": "string",
-          "value": "University of Nebraska at Omaha"
+          "value": "2021 - 2023"
         }
       }
     }

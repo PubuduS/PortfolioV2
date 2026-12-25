@@ -4,68 +4,26 @@
     "data": {
       "type": "map",
       "fields": {
-        "languagesCol1": {
-          "type": "map",
-          "fields": {
-            "C++": {
-              "type": "integer",
-              "value": "60"
-            },
-            "Angular": {
-              "type": "integer",
-              "value": "80"
-            },
-            "CSS": {
-              "type": "integer",
-              "value": "60"
-            }
-          }
-        },
-        "rightSubHeading": {
-          "type": "string",
-          "value": "SOFTWARE"
+        "id": {
+          "type": "integer",
+          "value": "1"
         },
         "languagesCol2": {
           "type": "map",
           "fields": {
-            "JAVA": {
-              "type": "integer",
-              "value": "50"
-            },
             "C#": {
               "type": "integer",
               "value": "60"
+            },
+            "JAVA": {
+              "type": "integer",
+              "value": "50"
             },
             "HTML": {
               "type": "integer",
               "value": "90"
             }
           }
-        },
-        "framework": {
-          "type": "array",
-          "values": [
-            {
-              "type": "string",
-              "value": "Unity Engine"
-            },
-            {
-              "type": "string",
-              "value": "MRTK"
-            },
-            {
-              "type": "string",
-              "value": "Bootstrap"
-            },
-            {
-              "type": "string",
-              "value": "Unreal"
-            },
-            {
-              "type": "string",
-              "value": "STL"
-            }
-          ]
         },
         "software": {
           "type": "array",
@@ -92,21 +50,63 @@
             }
           ]
         },
-        "toolHeading": {
-          "type": "string",
-          "value": "MOST FREQUENTLY USED TOOLS"
-        },
         "leftSubHeading": {
           "type": "string",
           "value": "FRAMEWORKS AND ENGINES"
         },
-        "id": {
-          "type": "integer",
-          "value": "1"
+        "rightSubHeading": {
+          "type": "string",
+          "value": "SOFTWARE"
+        },
+        "framework": {
+          "type": "array",
+          "values": [
+            {
+              "type": "string",
+              "value": "Unity Engine"
+            },
+            {
+              "type": "string",
+              "value": "MRTK"
+            },
+            {
+              "type": "string",
+              "value": "Bootstrap"
+            },
+            {
+              "type": "string",
+              "value": "Unreal"
+            },
+            {
+              "type": "string",
+              "value": "STL"
+            }
+          ]
+        },
+        "languagesCol1": {
+          "type": "map",
+          "fields": {
+            "C++": {
+              "type": "integer",
+              "value": "60"
+            },
+            "Angular": {
+              "type": "integer",
+              "value": "80"
+            },
+            "CSS": {
+              "type": "integer",
+              "value": "60"
+            }
+          }
         },
         "intro": {
           "type": "string",
           "value": "I've worked with a wide variety of programming languages. Here are a few technologies I have been working on recently"
+        },
+        "toolHeading": {
+          "type": "string",
+          "value": "MOST FREQUENTLY USED TOOLS"
         }
       }
     }

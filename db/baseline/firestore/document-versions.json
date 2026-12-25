@@ -10,25 +10,25 @@
             {
               "type": "map",
               "fields": {
-                "id": {
+                "uploadedAt": {
                   "type": "string",
-                  "value": "1730000000000-000001"
+                  "value": "2026-10-31T00:00:00.000Z"
+                },
+                "downloadUrl": {
+                  "type": "string",
+                  "value": "storage://portfolio/documents/cover-letter/1730000000000-000001.docx"
                 },
                 "pendingDeletes": {
                   "type": "array",
                   "values": []
                 },
-                "uploadedAt": {
-                  "type": "string",
-                  "value": "2026-10-31T00:00:00.000Z"
-                },
                 "storagePath": {
                   "type": "string",
                   "value": "portfolio/documents/cover-letter/1730000000000-000001.docx"
                 },
-                "downloadUrl": {
+                "id": {
                   "type": "string",
-                  "value": "storage://portfolio/documents/cover-letter/1730000000000-000001.docx"
+                  "value": "1730000000000-000001"
                 }
               }
             }
@@ -48,17 +48,9 @@
             {
               "type": "map",
               "fields": {
-                "uploadedAt": {
-                  "type": "string",
-                  "value": "2026-10-31T00:00:00.000Z"
-                },
                 "downloadUrl": {
                   "type": "string",
                   "value": "storage://portfolio/documents/resume/resume-1730000000000-000001.pdf"
-                },
-                "pendingDeletes": {
-                  "type": "array",
-                  "values": []
                 },
                 "id": {
                   "type": "string",
@@ -67,6 +59,14 @@
                 "storagePath": {
                   "type": "string",
                   "value": "portfolio/documents/resume/resume-1730000000000-000001.pdf"
+                },
+                "uploadedAt": {
+                  "type": "string",
+                  "value": "2026-10-31T00:00:00.000Z"
+                },
+                "pendingDeletes": {
+                  "type": "array",
+                  "values": []
                 }
               }
             }
